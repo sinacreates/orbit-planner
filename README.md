@@ -42,6 +42,10 @@ It stays on your Mac, in `~/Library/Application Support/Orbit Planner`. The app 
 
 The platform names and logos used as categories belong to their owners. Orbit is not connected to any of them.
 
+## Like it? Give it a star ⭐
+
+If you had fun with this or it saved you some time, please consider starring it.
+
 ## Usage
 
 © 2026 sinacreates. Free to run for your own personal use. Please don't sell or republish it.
