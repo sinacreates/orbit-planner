@@ -24,9 +24,9 @@ enum Snapshots {
         await shot("space")
         if let first = store.active.first {
             store.mutate(first.id) { p in
-                p.script = "Why robots can’t fold laundry\n\nHook: not chess, not walking. A towel.\n\nHere is why every lab struggles with it, and what finally started working."
-                p.inspo = [InspoItem(kind: .text, title: "Opening idea", note: "Start on a pile of towels, no talking for two seconds."),
-                           InspoItem(kind: .text, title: "Pacing", note: "Fast cuts until the reveal, then let it breathe.")]
+                p.script = "What year one taught me\n\nHook: I almost quit in month four.\n\nThree things I’d do differently: charge more, post before I feel ready, and talk to people every week."
+                p.inspo = [InspoItem(kind: .text, title: "Opening shot", note: "At the desk after work, laptop open, talking straight to camera."),
+                           InspoItem(kind: .text, title: "Reuse it", note: "Cut each lesson into its own Reel and one thread.")]
             }
             store.openID = first.id
             await shot("project")

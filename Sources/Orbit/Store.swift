@@ -295,13 +295,13 @@ final class Store: ObservableObject {
             if let due { p.due = Calendar.current.date(byAdding: .day, value: due, to: Calendar.current.startOfDay(for: Date())) }
             return p
         }
-        var a = mk("Why robots can’t fold laundry", 0, -420, -140, due: 1)
-        var b = mk("Reel: studio tour", 1, -150, -250, due: 0)
-        var d = mk("Dance trend remix", 2, 150, -230, due: 3)
-        var e = mk("Hot take thread", 3, 430, -120, due: 2)
-        var f = mk("Bakery rebrand", 4, -380, 130, due: 4)
-        var g = mk("Birthday video", 5, 20, 120, due: 5)
-        var h = mk("Collab ideas", 6, 380, 150)
+        var a = mk("What year one taught me", 0, -420, -140, due: 1)
+        var b = mk("Reel: pricing mistakes", 1, -150, -250, due: 0)
+        var d = mk("After my 9 to 5", 2, 150, -230, due: 3)
+        var e = mk("Thread: first clients", 3, 430, -120, due: 2)
+        var f = mk("Café launch campaign", 4, -380, 130, due: 4)
+        var g = mk("New brand photos", 5, 20, 120, due: 5)
+        var h = mk("Weekly newsletter", 6, 380, 150)
         a.refsDone = true; a.scriptDone = true; a.tasks[0].done = true; a.tasks[1].done = true
         b.workedAt = Date(); b.workedStage = .script
         d.workedAt = Date(); d.workedStage = .references
